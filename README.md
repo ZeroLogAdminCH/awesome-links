@@ -649,6 +649,7 @@
   <a href="https://github.com/pluginmd"><img src=".github/avatars/pluginmd.svg" width="64" height="64" alt="pluginmd" title="pluginmd" /></a>
   <a href="https://github.com/ViggoZ"><img src=".github/avatars/ViggoZ.svg" width="64" height="64" alt="ViggoZ" title="ViggoZ" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/JonathanOwenTJ"><img src=".github/avatars/JonathanOwenTJ.svg" width="64" height="64" alt="JonathanOwenTJ" title="JonathanOwenTJ" /></a>
   <a href="https://github.com/zhangdashan"><img src=".github/avatars/zhangdashan.svg" width="64" height="64" alt="zhangdashan" title="zhangdashan" /></a>
   <a href="https://github.com/luobo656"><img src=".github/avatars/luobo656.svg" width="64" height="64" alt="luobo656" title="luobo656" /></a>
   <a href="https://github.com/Mdtcy"><img src=".github/avatars/Mdtcy.svg" width="64" height="64" alt="Mdtcy" title="Mdtcy" /></a>
