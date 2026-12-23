@@ -637,6 +637,7 @@
   <a href="https://github.com/gentil-m"><img src=".github/avatars/gentil-m.svg" width="64" height="64" alt="gentil-m" title="gentil-m" /></a>
   <a href="https://github.com/JerryLiang"><img src=".github/avatars/JerryLiang.svg" width="64" height="64" alt="JerryLiang" title="JerryLiang" /></a>
   <a href="https://github.com/itsloukman"><img src=".github/avatars/itsloukman.svg" width="64" height="64" alt="itsloukman" title="itsloukman" /></a>
+  <a href="https://github.com/azeemkafridi"><img src=".github/avatars/azeemkafridi.svg" width="64" height="64" alt="azeemkafridi" title="azeemkafridi" /></a>
   <a href="https://github.com/nocertio"><img src=".github/avatars/nocertio.svg" width="64" height="64" alt="nocertio" title="nocertio" /></a>
   <a href="https://github.com/pacocartones"><img src=".github/avatars/pacocartones.svg" width="64" height="64" alt="pacocartones" title="pacocartones" /></a>
   <a href="https://github.com/pepehostpl"><img src=".github/avatars/pepehostpl.svg" width="64" height="64" alt="pepehostpl" title="pepehostpl" /></a>
@@ -646,7 +647,6 @@
   <a href="https://github.com/levindong2026"><img src=".github/avatars/levindong2026.svg" width="64" height="64" alt="levindong2026" title="levindong2026" /></a>
   <a href="https://github.com/pluginmd"><img src=".github/avatars/pluginmd.svg" width="64" height="64" alt="pluginmd" title="pluginmd" /></a>
   <a href="https://github.com/ViggoZ"><img src=".github/avatars/ViggoZ.svg" width="64" height="64" alt="ViggoZ" title="ViggoZ" /></a>
-  <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
   <a href="https://github.com/zhangdashan"><img src=".github/avatars/zhangdashan.svg" width="64" height="64" alt="zhangdashan" title="zhangdashan" /></a>
   <a href="https://github.com/luobo656"><img src=".github/avatars/luobo656.svg" width="64" height="64" alt="luobo656" title="luobo656" /></a>
@@ -680,6 +680,7 @@
   <a href="https://github.com/songwenlei"><img src=".github/avatars/songwenlei.svg" width="64" height="64" alt="songwenlei" title="songwenlei" /></a>
   <a href="https://github.com/leoncar2708"><img src=".github/avatars/leoncar2708.svg" width="64" height="64" alt="leoncar2708" title="leoncar2708" /></a>
   <a href="https://github.com/tumingke0"><img src=".github/avatars/tumingke0.svg" width="64" height="64" alt="tumingke0" title="tumingke0" /></a>
+  <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
   <a href="https://github.com/poirot1226"><img src=".github/avatars/poirot1226.svg" width="64" height="64" alt="poirot1226" title="poirot1226" /></a>
 </p>
 <!-- CONTRIBUTORS:END -->
