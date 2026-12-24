@@ -639,9 +639,9 @@
   <a href="https://github.com/nikomarinovic"><img src=".github/avatars/nikomarinovic.svg" width="64" height="64" alt="nikomarinovic" title="nikomarinovic" /></a>
   <a href="https://github.com/LanternW"><img src=".github/avatars/LanternW.svg" width="64" height="64" alt="LanternW" title="LanternW" /></a>
   <a href="https://github.com/AleksChen"><img src=".github/avatars/AleksChen.svg" width="64" height="64" alt="AleksChen" title="AleksChen" /></a>
-  <a href="https://github.com/acedatacloud-dev"><img src=".github/avatars/acedatacloud-dev.svg" width="64" height="64" alt="acedatacloud-dev" title="acedatacloud-dev" /></a>
   <a href="https://github.com/pluginmd"><img src=".github/avatars/pluginmd.svg" width="64" height="64" alt="pluginmd" title="pluginmd" /></a>
   <a href="https://github.com/ViggoZ"><img src=".github/avatars/ViggoZ.svg" width="64" height="64" alt="ViggoZ" title="ViggoZ" /></a>
+  <a href="https://github.com/hehehai"><img src=".github/avatars/hehehai.svg" width="64" height="64" alt="hehehai" title="hehehai" /></a>
   <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
   <a href="https://github.com/liu-cn"><img src=".github/avatars/liu-cn.svg" width="64" height="64" alt="liu-cn" title="liu-cn" /></a>
   <a href="https://github.com/cser700"><img src=".github/avatars/cser700.svg" width="64" height="64" alt="cser700" title="cser700" /></a>
@@ -684,6 +684,7 @@
   <a href="https://github.com/azeemkafridi"><img src=".github/avatars/azeemkafridi.svg" width="64" height="64" alt="azeemkafridi" title="azeemkafridi" /></a>
   <a href="https://github.com/yong076"><img src=".github/avatars/yong076.svg" width="64" height="64" alt="yong076" title="yong076" /></a>
   <a href="https://github.com/johnisanerd"><img src=".github/avatars/johnisanerd.svg" width="64" height="64" alt="johnisanerd" title="johnisanerd" /></a>
+  <a href="https://github.com/acedatacloud-dev"><img src=".github/avatars/acedatacloud-dev.svg" width="64" height="64" alt="acedatacloud-dev" title="acedatacloud-dev" /></a>
   <a href="https://github.com/pepehostpl"><img src=".github/avatars/pepehostpl.svg" width="64" height="64" alt="pepehostpl" title="pepehostpl" /></a>
   <a href="https://github.com/honghui"><img src=".github/avatars/honghui.svg" width="64" height="64" alt="honghui" title="honghui" /></a>
   <a href="https://github.com/nocertio"><img src=".github/avatars/nocertio.svg" width="64" height="64" alt="nocertio" title="nocertio" /></a>
